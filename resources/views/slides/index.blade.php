@@ -37,7 +37,7 @@
                 <td>{{ $slide->title2 }}</td>
                 <td>{{ $slide->title3 }}</td>
                 <td>{{ $slide->lien }}</td>
-                <td>
+                <td class="d-flex gap-1">
                     <a href="{{ route('slides.edit', $slide->id) }}" class="btn btn-sm btn-warning">Modifier</a>
                     <form action="{{ route('slides.destroy', $slide->id) }}" method="POST" style="display:inline-block;">
                         @csrf

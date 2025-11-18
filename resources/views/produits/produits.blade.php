@@ -49,7 +49,7 @@
                             <td>{{ $produit->quantite }}</td>
                             <td>{{ $produit->catégorie }}</td>
                             <td class="d-flex gap-1">
-                                <a href="" class="btn btn-info btn-sm"><i>Detail</i></a>
+                                <a href="{{ route('detailProd' , $produit->id)}}" class="btn btn-info btn-sm"><i>Detail</i></a>
                                 <a href="{{ route('edit', $produit->id) }}" class="btn btn-warning btn-sm">Update</a>
                                 <form action="{{ route('produits.delete', $produit->id) }}" method="POST"
                                       onsubmit="return confirm('Voulez-vous vraiment supprimer ce produit ?')">

@@ -163,7 +163,7 @@
                                         <a href="#" class="text-dark"><i class="fas fa-apple-alt text-secondary me-2"></i>
                                             Gold</a>
                                         <span>(1)</span>
-                                    </div>
+                                    </div>`
                                 </li>
                                 <li>
                                     <div class="product-color-item">
